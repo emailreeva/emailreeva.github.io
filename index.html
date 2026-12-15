@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reeva Patel — Engineering portfolio</title>
+<meta name="claude:search" content="A personal engineering portfolio website for a hardware builder. It walks through mechanical projects from a Baja racing team and FIRST Tech Challenge robots, with photos, CAD, FEA results, design iterations and a build process. Light aluminum and black styling with an orange accent, like a precision instrument; a maker portfolio or project showcase.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#0b0b0c,#ecedef);--mute:light-dark(#55585e,#9a9da3);--line:light-dark(#c9cbcf,#2c2f33);--acc:#ff4f00;--white:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,5vw,52px)}h3{font-size:clamp(24px,3vw,32px)}
+p{margin:0 0 1em;max-width:66ch}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.num{font-family:"Geist Mono",ui-monospace,monospace}
+figure{margin:0;background:var(--white);border-radius:6px;overflow:hidden}figure img{display:block;width:100%;height:100%;object-fit:contain}
+figcaption{font-size:13px;color:#55585e;padding:8px 12px;background:var(--white);border-top:1px solid #e3e4e6}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-weight:600;margin-right:auto}
+nav .links{display:flex;gap:18px;overflow-x:auto;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute);padding:10px 0;white-space:nowrap}nav .links a:hover{color:var(--ink)}
+</style>
+<nav><div class="wrap"><b>Reeva Patel</b><div class="links"><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(32px,6vw,72px)}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.035em}
+.hero .lede{font-size:clamp(19px,2vw,23px);line-height:1.4;margin:20px 0 28px;max-width:30ch}
+.hero .lede em{font-style:normal;color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:14px;color:var(--mute)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero figure{position:relative;aspect-ratio:950/1400;max-height:78vh;margin-inline:auto;width:100%}
+.hero figure img{padding:14px}
+.pin{position:absolute;font-size:13px;background:var(--ink);color:var(--bg);padding:4px 9px;border-radius:3px;white-space:nowrap}
+.pin::before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--acc);border:2px solid var(--white);top:50%;transform:translateY(-50%)}
+.pin.l::before{left:-14px}.pin.r::before{right:-14px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero figure{max-height:none;max-width:520px}}
+</style>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Reeva Patel</h1>
+    <p class="lede">I build robots, race cars, and <em>the parts that hold them together.</em></p>
+    <div class="tags"><span>UCI Anteater Baja Racing</span><span>FIRST Tech Challenge</span><span>SOLIDWORKS + FEA</span><span>Mill, lathe, CNC, laser</span></div>
+    <div class="cta"><a class="btn" href="#work">See my projects</a><a class="btn ghost" href="#process">How I work</a></div>
+  </div>
+  <figure>
+    <img src="ftc25.jpg" alt="FIRST Tech Challenge robot from 2025 with an extending linear slide and climbing arms">
+    <span class="pin r" style="top:11%;right:40%">Extending linear slide</span>
+    <span class="pin l" style="top:38%;left:14%">One-motor climb</span>
+  </figure>
+</div></header>
+
+<style>
+.proof{background:var(--ink);color:var(--bg)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.proof div{padding:clamp(22px,3vw,36px) clamp(12px,2vw,24px);border-left:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}
+.proof div:first-child{border-left:0;padding-left:0}
+.proof strong{display:block;font:500 clamp(34px,4.6vw,56px)/1 "Geist Mono",monospace;letter-spacing:-.04em}
+.proof strong i{font-style:normal;color:var(--acc)}
+.proof span{display:block;margin-top:10px;font-size:15px;line-height:1.4;opacity:.8}
+@media(max-width:760px){.proof .wrap{grid-template-columns:1fr 1fr}.proof div:nth-child(3){border-left:0;padding-left:0}.proof div{border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}.proof div:nth-child(-n+2){border-top:0}}
+</style>
+<section class="proof" aria-label="Results at a glance"><div class="wrap">
+  <div><strong>42.8<i>%</i></strong><span>less material in our Baja steering clevis, and it still passed FEA</span></div>
+  <div><strong>2.55<i>×</i></strong><span>factor of safety on that clevis with 3,000 N pushing two ways at once</span></div>
+  <div><strong>1<i> motor</i></strong><span>to pull our whole FTC robot up two bars</span></div>
+  <div><strong>3<i> tries</i></strong><span>before our slide winch finally had enough torque</span></div>
+</div></section>
+
+<style>
+#work{padding-block:clamp(56px,8vw,104px) 0}
+.sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:clamp(32px,5vw,56px)}
+.sechead p{color:var(--mute);margin:0;max-width:44ch}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);padding-block:clamp(40px,6vw,72px);border-top:1px solid var(--line)}
+.proj.flip>.media{order:-1}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin:14px 0 22px}
+.meta b{color:var(--acc);font-weight:500}
+.proj h4{font-size:15px;font-weight:600;margin:22px 0 6px}
+.proj ul{margin:0;padding-left:1.1em;max-width:62ch}.proj li{margin:.3em 0}
+.miss{border-left:3px solid var(--acc);padding:2px 0 2px 14px;margin-top:22px}
+.miss h4{margin-top:0}
+.media{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start}
+.media .big{grid-column:1/-1}
+.specs{width:100%;border-collapse:collapse;font-size:15px;margin-top:18px}
+.specs td{padding:9px 0;border-bottom:1px solid var(--line)}.specs td:last-child{text-align:right;font-family:"Geist Mono",monospace}
+.specs tr:first-child td{border-top:1px solid var(--line)}
+.specs .hi td:last-child{color:var(--acc);font-weight:500}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px;counter-reset:s}
+.steps div{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px;font-size:15px;line-height:1.45}
+.steps div::before{counter-increment:s;content:counter(s);display:block;font:500 22px "Geist Mono",monospace;color:var(--acc);margin-bottom:6px}
+.vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.vs .tag{font-size:13px;font-weight:600;margin:10px 0 4px}.vs p{font-size:15px;line-height:1.45;margin:0}
+@media(max-width:860px){.proj{grid-template-columns:1fr}.proj.flip>.media{order:0}.steps,.vs{grid-template-columns:1fr}}
+</style>
+<section id="work"><div class="wrap">
+  <div class="sechead"><h2>Projects</h2><p>Stuff I've worked on for UCI's Baja team and four seasons of FIRST Tech Challenge. I left in the versions that didn't work, because that's usually where I learned the most.</p></div>
+
+  <article class="proj">
+    <div>
+      <h3>Steering clevis redesign</h3>
+      <div class="meta"><span>UCI Anteater Baja Racing</span><span>Solo</span><b>−42.8% volume</b></div>
+      <p>The clevis in our rack-and-pinion steering was heavier than it needed to be. My job was to take weight out without making it weaker where it carries load, and without messing up how the heim joint and washer fit. I'd change the CAD, run a static FEA in SOLIDWORKS, look at where the stress was, and do it again.</p>
+      <h4>What I changed</h4>
+      <ul>
+        <li>Deepened the central cut from 1.17 in to 1.50 in</li>
+        <li>Thinned the fork arms that retain the heim joint</li>
+        <li>Kept the same radius on the circular relief so the washer still fits, but moved it down since the groove got deeper</li>
+        <li>Only cut material where the stress was low and left the main load paths alone</li>
+      </ul>
+      <h4>Checking it</h4>
+      <p>I fixed the lower mounting hole and put bearing loads on the two upper bolt holes. I made the mesh finer around the holes and the curved spots, since that's where I expected the stress to pile up. The final run had 3,000 N vertical and 3,000 N horizontal at the same time, which was the worst case we were designing for.</p>
+    </div>
+    <div class="media">
+      <figure class="big"><img src="clevis_fea.jpg" alt="Von Mises stress plot of the redesigned steering clevis"><figcaption>Von Mises stress, combined worst-case steering load</figcaption></figure>
+      <table class="specs big">
+        <tr><td>Max von Mises stress</td><td>207.9 MPa</td></tr>
+        <tr><td>AISI 1045 yield strength</td><td>530 MPa</td></tr>
+        <tr><td>Max stress as % of yield</td><td>39.2%</td></tr>
+        <tr class="hi"><td>Factor of safety</td><td>≈ 2.55</td></tr>
+        <tr><td>Max displacement</td><td>0.0531 mm</td></tr>
+      </table>
+    </div>
+  </article>
+
+  <article class="proj flip">
+    <div>
+      <h3>Linear slide and one-motor climber</h3>
+      <div class="meta"><span>FIRST Tech Challenge, 2025</span><span>With 1 teammate</span><b>Climbs 2 bars</b></div>
+      <p>This robot had to drop samples in the high basket and then climb two bars. We ended up with one linear slide that extends up to the high basket, and the whole climb runs off one high-torque motor.</p>
+      <p><a class="btn" href="https://drive.google.com/file/d/1iG3m2PewvLx0yXdklSXm0A6nEJ1sDJZI/view?usp=sharing">Watch the robot climb (video)</a></p>
+      <div class="miss"><h4>What didn't work first</h4><p>Our first plan had one slide for intake, another for outtake, and a bucket to pass samples between them. Once we counted it up, that was three servos on the claw plus a motor for each slide and another for a swing arm. Way too much, so we combined it all into one slide.</p></div>
+      <h4>Getting it to climb</h4>
+      <div class="steps">
+        <div>First version: a gear on the arms, chained down to a small sprocket at the drivetrain, all on one high-torque motor.</div>
+        <div>It needed more torque to get to the second bar, so we went to bigger gears and a 4:1 ratio. Torque = motor torque × (large teeth ÷ small teeth).</div>
+        <div>The chain needed more tension to lift, so we made our own tensioner from two sprockets, two custom plates and an axle we machined on the lathe.</div>
+      </div>
+    </div>
+    <div class="media">
+      <figure><img src="climb_photo2.jpg" alt="Side view of the 2025 robot with the slide extended"></figure>
+      <figure><img src="climb_photo1.jpg" alt="Close-up of the chain and large sprocket on the climbing arm"></figure>
+      <figure class="big"><img src="ascent.jpg" alt="Diagram of the five-step ascent from bar one to bar two"><figcaption>Five-step ascent from bar 1 to bar 2</figcaption></figure>
+      <figure class="big"><img src="whiteboard25.jpg" alt="Reeva sketching the robot design on a whiteboard"><figcaption>Working it out on the whiteboard</figcaption></figure>
+      <figure><img src="sketch25.jpg" alt="Early pencil sketch of the arm concept"><figcaption>First sketch</figcaption></figure>
+      <figure><img src="climb_diag.jpg" alt="Diagram of chains, sprockets and timing belt in the climber"><figcaption>Drive layout</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Steering rack mount</h3>
+      <div class="meta"><span>UCI Anteater Baja Racing</span><span>Solo</span><b>FoS 2.84</b></div>
+      <p>We needed a way to attach the steering rack to the diagonal tubes in the toe box. The rack mounts can spin around the rack before they're installed, so I turned them until they were roughly parallel to the tubes. Then I designed a sheet metal tab that bolts to each mount and gets welded to the chassis. That way we didn't have to change the rack at all.</p>
+      <h4>What it had to do</h4>
+      <ul>
+        <li>Clear the 2.00 in steering rack boots</li>
+        <li>Line up with the 1.00 in OD × 0.049 in wall 4130 chassis tubing</li>
+        <li>Be easy to make and weld</li>
+        <li>Handle steering loads without yielding or bending much</li>
+      </ul>
+      <h4>The part</h4>
+      <p>It's two 0.125 in 4130 steel tabs, one on each side, with two 0.257 in holes 1.875 in apart. For the FEA I fixed the welded edge and split 3,000 N between the two bolt holes.</p>
+    </div>
+    <div class="media">
+      <figure class="big"><img src="rack_fea.jpg" alt="Stress plot of the steering rack mounting tab"><figcaption>Nodal stress, 1,500 N per bolt hole</figcaption></figure>
+      <table class="specs big">
+        <tr><td>Material</td><td>AISI 4130</td></tr>
+        <tr><td>Max von Mises stress</td><td>161.9 MPa</td></tr>
+        <tr><td>Yield strength</td><td>460 MPa</td></tr>
+        <tr><td>Max stress as % of yield</td><td>35.2%</td></tr>
+        <tr class="hi"><td>Factor of safety</td><td>2.84</td></tr>
+        <tr><td>Max displacement</td><td>0.0102 mm</td></tr>
+      </table>
+    </div>
+  </article>
+
+  <article class="proj flip">
+    <div>
+      <h3>Custom-built linear slide</h3>
+      <div class="meta"><span>FIRST Tech Challenge, 2024</span><span>With 2 teammates</span><b>3 winch iterations</b></div>
+      <p>Instead of kit parts, we built this slide out of industrial hardware: extruded aluminum, rails and ball-bearing carriages. It came out a lot stiffer, so we could place pixels at any height on the backdrop.</p>
+      <h4>The math</h4>
+      <ul>
+        <li>We tilted the slide 30° so it would already be lined up with the backboard. From tan 30° = x / 0.125, each stage had to sit 0.072 in lower than the one before it.</li>
+        <li>The string has to stay parallel, or the tension changes as the slide extends. We offset each pulley from the edge of the extrusion by its internal radius, so the string leaves one pulley and enters the next at the same angle.</li>
+      </ul>
+      <h4>Fitting under the height limit</h4>
+      <p>With the goBILDA motor setup the slide was too tall, so we moved the motor and a custom winch to the side. That kept it under twelve inches so the robot could drive under the truss. The winch took three tries before it had enough torque.</p>
+    </div>
+    <div class="media">
+      <figure class="big"><img src="slide_robot.jpg" alt="2024 robot with the custom linear slide raised and a bar-hanging hook"><figcaption>Slide raised, with the bar-hanging hook</figcaption></figure>
+      <figure><img src="slide_diag.jpg" alt="Labelled diagram of the slide: string, extrusion, railing, carriage, spring, stopping bolt, pulley"><figcaption>Slide layout</figcaption></figure>
+      <figure><img src="hook.jpg" alt="Bent aluminum bar-hanging hook mounted on an extrusion block"><figcaption>Bar-hanging hook</figcaption></figure>
+      <figure><img src="slide_sketch.jpg" alt="Whiteboard sketch working out the 30 degree angle"><figcaption>Whiteboard working</figcaption></figure>
+      <figure><img src="slide_trig.jpg" alt="Triangle showing tan 30 degrees equals x over 0.125, so x equals 0.072"><figcaption>Stage offset: x = 0.125 · tan 30° ≈ 0.072 in</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Pixel presenter ramp</h3>
+      <div class="meta"><span>FIRST Tech Challenge, 2024</span><span>With 1 teammate</span><b>3 versions</b></div>
+      <p>This is what put pixels (the game pieces) on the backdrop. We wanted a few inches of wiggle room so the drivers didn't have to line up perfectly.</p>
+      <div class="vs">
+        <div><figure><img src="ramp_v1.jpg" alt="Version 1 fixed ramp"></figure><div class="tag">Version 1</div><p>The ramp dropped pixels in fine, but it didn't move, so if we bumped the backdrop we could lose all of them.</p></div>
+        <div><figure><img src="ramp_v2.jpg" alt="Version 2 robot with the ramp, metal railings and hinge"></figure><div class="tag">Version 2</div><p>Added spring hinges so it could push against the backdrop, and a gate that turns 90° to release pixels. The metal rails kept the claw from sitting flush though, and lining up was still hard.</p></div>
+        <div><figure><img src="ramp_final.jpg" alt="Final pixel presenter with foam guides, rotating gate and spring hinge"></figure><div class="tag">Final</div><p>Bendy railing to guide the pixels, a spring hinge so it fits in 18 in and pops out when the slide goes up, and a servo gate that can drop 1, 2 or 0 pixels.</p></div>
+      </div>
+    </div>
+    <div class="media">
+      <figure class="big"><img src="ftc24.jpg" alt="2024 robot with the pixel ramp and custom linear slide"><figcaption>The 2024 robot</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj flip">
+    <div>
+      <h3>Drone launcher</h3>
+      <div class="meta"><span>FIRST Tech Challenge</span><span>With 1 teammate</span><b>3D printed</b></div>
+      <p>We had to launch a paper drone, so we 3D printed a seat that holds the fuselage and attaches to an elastic band. A metal hook holds the seat back and rotates up to let it go. It's tilted up a bit so the drone flies in an arc.</p>
+      <div class="miss"><h4>What didn't work first</h4><p>Version 1 was too short and too tall. The band was also attached off-center, so there was a torque on it (τ = r × F) we didn't want. Making the back side shorter put the band all in one plane, so r went to zero and so did the torque. Since it was 3D printed, we could change the size and reprint quickly.</p></div>
+    </div>
+    <div class="media">
+      <figure><img src="drone_cad.jpg" alt="CAD model of the launcher seat with slot for the hook and channel for the elastic band"><figcaption>CAD</figcaption></figure>
+      <figure><img src="drone_print.jpg" alt="Red 3D printed launcher with elastic band"><figcaption>Printed part</figcaption></figure>
+      <figure class="big"><img src="drone_plane.jpg" alt="Paper drone loaded on the robot launcher"><figcaption>Loaded on the robot</figcaption></figure>
+    </div>
+  </article>
+</div></section>
+
+<style>
+#process{background:var(--panel);border-block:1px solid var(--line);margin-top:clamp(40px,6vw,72px);padding-block:clamp(56px,8vw,96px)}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:36px;border-top:2px solid var(--ink)}
+.flow div{padding:18px 14px 0 0;position:relative}
+.flow div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
+.flow div:last-child::before{background:var(--acc);border-color:var(--acc)}
+.flow b{display:block;font-weight:600;margin-bottom:6px}
+.flow span{font-size:15px;color:var(--mute);line-height:1.45;display:block}
+@media(max-width:860px){.flow{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:6px}.flow div{padding:0 0 22px 22px}.flow div::before{top:4px;left:-7px}}
+</style>
+<section id="process"><div class="wrap">
+  <h2>How I build</h2>
+  <p style="margin-top:16px;color:var(--mute)">This is pretty much how every project above went. I usually go around more than once.</p>
+  <div class="flow">
+    <div><b>Sketch</b><span>I start on paper or a whiteboard, like the 2025 arm and the 30° slide.</span></div>
+    <div><b>Calculate</b><span>Gear ratios, torque, chain tension, angles. I try to do this before cutting anything.</span></div>
+    <div><b>Model</b><span>CAD in SOLIDWORKS, using real tube sizes, clearances and the game rules.</span></div>
+    <div><b>Simulate</b><span>Static FEA with a finer mesh where it matters and the worst-case load.</span></div>
+    <div><b>Make</b><span>Bandsaw, drill press, vertical mill, lathe, CNC, laser cutter, 3D printer.</span></div>
+    <div><b>Test and iterate</b><span>Three ramps, three winches, two launchers. Whatever broke told me what to fix next.</span></div>
+  </div>
+</div></section>
+
+<style>
+#about{padding-block:clamp(56px,8vw,104px)}
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+#about p.big{font-size:clamp(19px,2vw,22px);line-height:1.5;margin-top:22px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.photos figure{aspect-ratio:1/1}.photos img{object-fit:cover}
+.photos figure:first-child{grid-row:span 2;aspect-ratio:auto}
+@media(max-width:820px){#about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap">
+  <div>
+    <h2>About me</h2>
+    <p class="big">Hi! I'm Reeva. I'm an engineering student, and I'm most into hands-on hardware: designing parts and then actually building them.</p>
+    <p>I've led the design and build of fully custom mechanical systems, starting from rough ideas and testing them until they worked. I've machined parts on the bandsaw, drill press, vertical mill, CNC and laser cutter. My favorite part is turning a design into something real and then making it better.</p>
+  </div>
+  <div class="photos">
+    <figure><img src="about2.jpg" alt="Reeva working on an FTC robot in the shop"></figure>
+    <figure><img src="about1.jpg" alt="Reeva cutting metal stock with a mentor"></figure>
+    <figure><img src="about3.jpg" alt="Reeva at the drill press in the workshop"></figure>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:var(--bg);padding-block:clamp(56px,8vw,96px)}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+#contact h2 span{color:var(--acc)}
+.ways{list-style:none;margin:0;padding:0}
+.ways li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent);font-size:17px}
+.ways li span:first-child{opacity:.7}.ways a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--acc)}
+footer{background:var(--ink);color:var(--bg);opacity:.96;font-size:13px}
+footer .wrap{padding-block:20px;border-top:1px solid color-mix(in srgb,var(--bg) 18%,transparent);opacity:.6}
+@media(max-width:760px){#contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <ul class="ways">
+    <li><span>Email</span><a href="mailto:emailreeva@gmail.com">emailreeva@gmail.com</a></li>
+    <li><span>Phone</span><a href="tel:+16502438591">650-243-8591</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/reeva-patel-ba0588354/">linkedin.com/in/reeva-patel</a></li>
+    <li><span>Full PDF portfolio</span><a href="https://drive.google.com/file/d/1YPC_dvDTnykQuPigkKpDzhjcgrIRb2ac/view?usp=sharing">View on Google Drive</a></li>
+  </ul>
+</div></section>
+<footer><div class="wrap">© 2026 Reeva Patel</div></footer>
+
+</body>
+</html>
